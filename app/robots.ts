@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: ['/api/', '/profile/', '/create-listing/', '/update-listing/'],
         },
-        sitemap: 'https://nexthomeyash.vercel.app/sitemap.xml',
+        sitemap: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://nexthomeyash.vercel.app'}/sitemap.xml`,
     };
 }

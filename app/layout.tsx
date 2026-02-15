@@ -17,7 +17,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nexthomeyash.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://nexthomeyash.vercel.app"),
   title: {
     default: "NextHome | Discover Your Dream Home",
     template: "%s | NextHome"
